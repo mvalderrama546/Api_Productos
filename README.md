@@ -48,10 +48,11 @@ mi-proyecto-api-meli/
 
 ### 1. Clonar el Repositorio
 
-```bash
-git clone <URL_DEL_REPOSITORIO>
-cd mi-proyecto-api-meli
-```
+el repositorio (creará la carpeta "Api_Productos")
+git clone https://github.com/mvalderrama546/Api_Productos.git
+
+# 2. Entra en la carpeta que se acaba de crear
+cd Api_Productos
 
 ### 2. Crear Entorno Virtual
 
@@ -286,36 +287,16 @@ MAX_LIMIT=100
 - [ ] Monitoreo y alertas
 - [ ] Documentación de API
 
-## 🤝 Contribuir
-
-1. Fork el proyecto
-2. Crear una rama para tu feature (`git checkout -b feature/AmazingFeature`)
-3. Commit tus cambios (`git commit -m 'Add some AmazingFeature'`)
-4. Push a la rama (`git push origin feature/AmazingFeature`)
-5. Abrir un Pull Request
-
 ## 📝 Licencia
 
 Este proyecto está bajo la Licencia MIT. Ver el archivo `LICENSE` para más detalles.
 
 ## 👨‍💻 Autor
 
-**Tu Nombre** - [tu-email@ejemplo.com](mailto:tu-email@ejemplo.com)
+**Michael Valderrama Plazas** - [mvalderrama546@gmail.com]
 
 ## 🙏 Agradecimientos
 
 - [FastAPI](https://fastapi.tiangolo.com/) - Framework web moderno
 - [Pydantic](https://pydantic-docs.helpmanual.io/) - Validación de datos
 - [MercadoLibre](https://www.mercadolibre.com/) - Inspiración para el modelo de datos
-
-## 📞 Soporte
-
-Si tienes alguna pregunta o necesitas ayuda:
-
-- 📧 Email: [tu-email@ejemplo.com](mailto:tu-email@ejemplo.com)
-- 🐛 Issues: [Crear un issue](https://github.com/tu-usuario/mi-proyecto-api-meli/issues)
-- 📖 Wiki: [Documentación del proyecto](https://github.com/tu-usuario/mi-proyecto-api-meli/wiki)
-
----
-
-⭐ **¡No olvides darle una estrella al proyecto si te gustó!**
