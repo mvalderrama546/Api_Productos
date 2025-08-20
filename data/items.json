@@ -1,0 +1,638 @@
+[
+  {
+    "id": "MLA123456",
+    "title": "Celular Smartphone Genérico 128gb Ram 8gb",
+    "price": {
+      "currency": "COP",
+      "amount": 750000,
+      "decimals": 0
+    },
+    "picture_url": "https://http2.mlstatic.com/D_NQ_NP_668995-MLA74399982238_022024-O.webp",
+    "condition": "new",
+    "free_shipping": true,
+    "seller_id": 101,
+    "attributes": [
+      {"name": "Marca", "value": "Genérica"},
+      {"name": "Modelo", "value": "Smartphone Pro X"},
+      {"name": "Memoria interna", "value": "128 GB"},
+      {"name": "RAM", "value": "8 GB"},
+      {"name": "Color", "value": "Negro"},
+      {"name": "Sistema operativo", "value": "Android 13"}
+    ]
+  },
+  {
+    "id": "MLA654321",
+    "title": "Teclado Mecánico Gamer RGB",
+    "price": {
+      "currency": "COP",
+      "amount": 320000,
+      "decimals": 0
+    },
+    "picture_url": "https://http2.mlstatic.com/D_NQ_NP_914578-MLA73022131924_112023-O.webp",
+    "condition": "new",
+    "free_shipping": false,
+    "seller_id": 102,
+    "attributes": [
+      {"name": "Marca", "value": "TechGear"},
+      {"name": "Modelo", "value": "K-800"},
+      {"name": "Es gamer", "value": "Sí"},
+      {"name": "Tipo de switch", "value": "Blue"},
+      {"name": "Iluminación", "value": "RGB"},
+      {"name": "Conectividad", "value": "USB-C"}
+    ]
+  },
+  {
+    "id": "MLA789012",
+    "title": "Laptop HP Pavilion 15.6\" Intel i5 8GB 256GB SSD",
+    "price": {
+      "currency": "COP",
+      "amount": 1850000,
+      "decimals": 0
+    },
+    "picture_url": "https://http2.mlstatic.com/D_NQ_NP_123456-MLA78901234567_012024-O.webp",
+    "condition": "new",
+    "free_shipping": true,
+    "seller_id": 103,
+    "attributes": [
+      {"name": "Marca", "value": "HP"},
+      {"name": "Modelo", "value": "Pavilion 15-eg0000"},
+      {"name": "Procesador", "value": "Intel Core i5-1135G7"},
+      {"name": "RAM", "value": "8 GB"},
+      {"name": "Almacenamiento", "value": "256 GB SSD"},
+      {"name": "Pantalla", "value": "15.6 pulgadas"},
+      {"name": "Sistema operativo", "value": "Windows 11"}
+    ]
+  },
+  {
+    "id": "MLA345678",
+    "title": "Auriculares Sony WH-1000XM4 Bluetooth",
+    "price": {
+      "currency": "COP",
+      "amount": 890000,
+      "decimals": 0
+    },
+    "picture_url": "https://http2.mlstatic.com/D_NQ_NP_234567-MLA34567890123_012024-O.webp",
+    "condition": "new",
+    "free_shipping": true,
+    "seller_id": 104,
+    "attributes": [
+      {"name": "Marca", "value": "Sony"},
+      {"name": "Modelo", "value": "WH-1000XM4"},
+      {"name": "Tipo", "value": "Over-ear"},
+      {"name": "Conectividad", "value": "Bluetooth 5.0"},
+      {"name": "Cancelación de ruido", "value": "Sí"},
+      {"name": "Batería", "value": "30 horas"},
+      {"name": "Color", "value": "Negro"}
+    ]
+  },
+  {
+    "id": "MLA456789",
+    "title": "Monitor Samsung 24\" Full HD 75Hz",
+    "price": {
+      "currency": "COP",
+      "amount": 420000,
+      "decimals": 0
+    },
+    "picture_url": "https://http2.mlstatic.com/D_NQ_NP_345678-MLA45678901234_012024-O.webp",
+    "condition": "new",
+    "free_shipping": false,
+    "seller_id": 105,
+    "attributes": [
+      {"name": "Marca", "value": "Samsung"},
+      {"name": "Modelo", "value": "LF24T350FHLXZB"},
+      {"name": "Tamaño", "value": "24 pulgadas"},
+      {"name": "Resolución", "value": "1920x1080"},
+      {"name": "Frecuencia", "value": "75 Hz"},
+      {"name": "Panel", "value": "IPS"},
+      {"name": "Color", "value": "Negro"}
+    ]
+  },
+  {
+    "id": "MLA567890",
+    "title": "Mouse Logitech G Pro X Superlight",
+    "price": {
+      "currency": "COP",
+      "amount": 280000,
+      "decimals": 0
+    },
+    "picture_url": "https://http2.mlstatic.com/D_NQ_NP_456789-MLA56789012345_012024-O.webp",
+    "condition": "new",
+    "free_shipping": true,
+    "seller_id": 106,
+    "attributes": [
+      {"name": "Marca", "value": "Logitech"},
+      {"name": "Modelo", "value": "G Pro X Superlight"},
+      {"name": "Tipo", "value": "Inalámbrico"},
+      {"name": "Sensor", "value": "HERO 25K"},
+      {"name": "Peso", "value": "63 gramos"},
+      {"name": "Conectividad", "value": "2.4 GHz"},
+      {"name": "Color", "value": "Blanco"}
+    ]
+  },
+  {
+    "id": "MLA678901",
+    "title": "Tablet Apple iPad 10.2\" 64GB WiFi",
+    "price": {
+      "currency": "COP",
+      "amount": 1650000,
+      "decimals": 0
+    },
+    "picture_url": "https://http2.mlstatic.com/D_NQ_NP_567890-MLA67890123456_012024-O.webp",
+    "condition": "new",
+    "free_shipping": true,
+    "seller_id": 107,
+    "attributes": [
+      {"name": "Marca", "value": "Apple"},
+      {"name": "Modelo", "value": "iPad 10.2"},
+      {"name": "Tamaño", "value": "10.2 pulgadas"},
+      {"name": "Almacenamiento", "value": "64 GB"},
+      {"name": "Conectividad", "value": "WiFi"},
+      {"name": "Procesador", "value": "A13 Bionic"},
+      {"name": "Color", "value": "Gris espacial"}
+    ]
+  },
+  {
+    "id": "MLA789012",
+    "title": "Cámara Canon EOS Rebel T7 DSLR",
+    "price": {
+      "currency": "COP",
+      "amount": 1200000,
+      "decimals": 0
+    },
+    "picture_url": "https://http2.mlstatic.com/D_NQ_NP_678901-MLA78901234567_012024-O.webp",
+    "condition": "new",
+    "free_shipping": false,
+    "seller_id": 108,
+    "attributes": [
+      {"name": "Marca", "value": "Canon"},
+      {"name": "Modelo", "value": "EOS Rebel T7"},
+      {"name": "Tipo", "value": "DSLR"},
+      {"name": "Sensor", "value": "24.1 MP APS-C"},
+      {"name": "Lente incluido", "value": "18-55mm f/3.5-5.6"},
+      {"name": "Video", "value": "1080p Full HD"},
+      {"name": "Color", "value": "Negro"}
+    ]
+  },
+  {
+    "id": "MLA890123",
+    "title": "Consola PlayStation 5 825GB",
+    "price": {
+      "currency": "COP",
+      "amount": 2800000,
+      "decimals": 0
+    },
+    "picture_url": "https://http2.mlstatic.com/D_NQ_NP_789012-MLA89012345678_012024-O.webp",
+    "condition": "new",
+    "free_shipping": true,
+    "seller_id": 109,
+    "attributes": [
+      {"name": "Marca", "value": "Sony"},
+      {"name": "Modelo", "value": "PlayStation 5"},
+      {"name": "Almacenamiento", "value": "825 GB SSD"},
+      {"name": "Tipo", "value": "Digital Edition"},
+      {"name": "Control incluido", "value": "DualSense"},
+      {"name": "Resolución", "value": "4K"},
+      {"name": "Color", "value": "Blanco"}
+    ]
+  },
+  {
+    "id": "MLA901234",
+    "title": "Smart TV LG 55\" 4K UHD OLED",
+    "price": {
+      "currency": "COP",
+      "amount": 3200000,
+      "decimals": 0
+    },
+    "picture_url": "https://http2.mlstatic.com/D_NQ_NP_890123-MLA90123456789_012024-O.webp",
+    "condition": "new",
+    "free_shipping": true,
+    "seller_id": 110,
+    "attributes": [
+      {"name": "Marca", "value": "LG"},
+      {"name": "Modelo", "value": "OLED55C1"},
+      {"name": "Tamaño", "value": "55 pulgadas"},
+      {"name": "Resolución", "value": "4K UHD"},
+      {"name": "Tecnología", "value": "OLED"},
+      {"name": "Smart TV", "value": "Sí"},
+      {"name": "Color", "value": "Negro"}
+    ]
+  },
+  {
+    "id": "MLA012345",
+    "title": "Impresora HP LaserJet Pro M404n",
+    "price": {
+      "currency": "COP",
+      "amount": 450000,
+      "decimals": 0
+    },
+    "picture_url": "https://http2.mlstatic.com/D_NQ_NP_901234-MLA01234567890_012024-O.webp",
+    "condition": "new",
+    "free_shipping": false,
+    "seller_id": 111,
+    "attributes": [
+      {"name": "Marca", "value": "HP"},
+      {"name": "Modelo", "value": "LaserJet Pro M404n"},
+      {"name": "Tipo", "value": "Láser monocromática"},
+      {"name": "Conectividad", "value": "Ethernet"},
+      {"name": "Velocidad", "value": "28 ppm"},
+      {"name": "Resolución", "value": "1200 x 1200 dpi"},
+      {"name": "Color", "value": "Blanco"}
+    ]
+  },
+  {
+    "id": "MLA123789",
+    "title": "Router TP-Link Archer C6 AC1200",
+    "price": {
+      "currency": "COP",
+      "amount": 180000,
+      "decimals": 0
+    },
+    "picture_url": "https://http2.mlstatic.com/D_NQ_NP_012345-MLA12378901234_012024-O.webp",
+    "condition": "new",
+    "free_shipping": true,
+    "seller_id": 112,
+    "attributes": [
+      {"name": "Marca", "value": "TP-Link"},
+      {"name": "Modelo", "value": "Archer C6"},
+      {"name": "Velocidad", "value": "AC1200"},
+      {"name": "Banda dual", "value": "Sí"},
+      {"name": "Antenas", "value": "3 externas"},
+      {"name": "Puertos", "value": "4 LAN + 1 WAN"},
+      {"name": "Color", "value": "Negro"}
+    ]
+  },
+  {
+    "id": "MLA234890",
+    "title": "Disco Duro Externo Seagate 2TB USB 3.0",
+    "price": {
+      "currency": "COP",
+      "amount": 220000,
+      "decimals": 0
+    },
+    "picture_url": "https://http2.mlstatic.com/D_NQ_NP_123456-MLA23489012345_012024-O.webp",
+    "condition": "new",
+    "free_shipping": true,
+    "seller_id": 113,
+    "attributes": [
+      {"name": "Marca", "value": "Seagate"},
+      {"name": "Modelo", "value": "Backup Plus"},
+      {"name": "Capacidad", "value": "2 TB"},
+      {"name": "Interfaz", "value": "USB 3.0"},
+      {"name": "Tipo", "value": "HDD"},
+      {"name": "Compatible", "value": "Windows/Mac"},
+      {"name": "Color", "value": "Negro"}
+    ]
+  },
+  {
+    "id": "MLA345901",
+    "title": "Memoria RAM Kingston Fury 16GB DDR4 3200MHz",
+    "price": {
+      "currency": "COP",
+      "amount": 180000,
+      "decimals": 0
+    },
+    "picture_url": "https://http2.mlstatic.com/D_NQ_NP_234567-MLA34590123456_012024-O.webp",
+    "condition": "new",
+    "free_shipping": true,
+    "seller_id": 114,
+    "attributes": [
+      {"name": "Marca", "value": "Kingston"},
+      {"name": "Modelo", "value": "Fury Beast"},
+      {"name": "Capacidad", "value": "16 GB"},
+      {"name": "Tipo", "value": "DDR4"},
+      {"name": "Velocidad", "value": "3200 MHz"},
+      {"name": "Latencia", "value": "CL16"},
+      {"name": "Color", "value": "Negro"}
+    ]
+  },
+  {
+    "id": "MLA456012",
+    "title": "Procesador AMD Ryzen 5 5600X 6-Core",
+    "price": {
+      "currency": "COP",
+      "amount": 850000,
+      "decimals": 0
+    },
+    "picture_url": "https://http2.mlstatic.com/D_NQ_NP_345678-MLA45601234567_012024-O.webp",
+    "condition": "new",
+    "free_shipping": true,
+    "seller_id": 115,
+    "attributes": [
+      {"name": "Marca", "value": "AMD"},
+      {"name": "Modelo", "value": "Ryzen 5 5600X"},
+      {"name": "Núcleos", "value": "6"},
+      {"name": "Hilos", "value": "12"},
+      {"name": "Frecuencia base", "value": "3.7 GHz"},
+      {"name": "Socket", "value": "AM4"},
+      {"name": "TDP", "value": "65W"}
+    ]
+  },
+  {
+    "id": "MLA567123",
+    "title": "Placa Base MSI B550M PRO-VDH WiFi",
+    "price": {
+      "currency": "COP",
+      "amount": 420000,
+      "decimals": 0
+    },
+    "picture_url": "https://http2.mlstatic.com/D_NQ_NP_456789-MLA56712345678_012024-O.webp",
+    "condition": "new",
+    "free_shipping": false,
+    "seller_id": 116,
+    "attributes": [
+      {"name": "Marca", "value": "MSI"},
+      {"name": "Modelo", "value": "B550M PRO-VDH WiFi"},
+      {"name": "Socket", "value": "AM4"},
+      {"name": "Chipset", "value": "B550"},
+      {"name": "WiFi", "value": "Sí"},
+      {"name": "Formato", "value": "Micro-ATX"},
+      {"name": "Color", "value": "Negro"}
+    ]
+  },
+  {
+    "id": "MLA678234",
+    "title": "Tarjeta Gráfica NVIDIA GeForce RTX 3060 12GB",
+    "price": {
+      "currency": "COP",
+      "amount": 1800000,
+      "decimals": 0
+    },
+    "picture_url": "https://http2.mlstatic.com/D_NQ_NP_567890-MLA67823456789_012024-O.webp",
+    "condition": "new",
+    "free_shipping": true,
+    "seller_id": 117,
+    "attributes": [
+      {"name": "Marca", "value": "NVIDIA"},
+      {"name": "Modelo", "value": "GeForce RTX 3060"},
+      {"name": "Memoria", "value": "12 GB GDDR6"},
+      {"name": "Tipo", "value": "Dedicated"},
+      {"name": "Ray Tracing", "value": "Sí"},
+      {"name": "DLSS", "value": "Sí"},
+      {"name": "Color", "value": "Negro"}
+    ]
+  },
+  {
+    "id": "MLA789345",
+    "title": "Fuente de Poder EVGA 650W 80+ Gold",
+    "price": {
+      "currency": "COP",
+      "amount": 380000,
+      "decimals": 0
+    },
+    "picture_url": "https://http2.mlstatic.com/D_NQ_NP_678901-MLA78934567890_012024-O.webp",
+    "condition": "new",
+    "free_shipping": true,
+    "seller_id": 118,
+    "attributes": [
+      {"name": "Marca", "value": "EVGA"},
+      {"name": "Modelo", "value": "650 GQ"},
+      {"name": "Potencia", "value": "650W"},
+      {"name": "Certificación", "value": "80+ Gold"},
+      {"name": "Modular", "value": "Semi-modular"},
+      {"name": "Formato", "value": "ATX"},
+      {"name": "Color", "value": "Negro"}
+    ]
+  },
+  {
+    "id": "MLA901567",
+    "title": "Ventilador CPU Cooler Master Hyper 212",
+    "price": {
+      "currency": "COP",
+      "amount": 120000,
+      "decimals": 0
+    },
+    "picture_url": "https://http2.mlstatic.com/D_NQ_NP_890123-MLA90156789012_012024-O.webp",
+    "condition": "new",
+    "free_shipping": true,
+    "seller_id": 120,
+    "attributes": [
+      {"name": "Marca", "value": "Cooler Master"},
+      {"name": "Modelo", "value": "Hyper 212"},
+      {"name": "Tipo", "value": "Aire"},
+      {"name": "Tamaño ventilador", "value": "120mm"},
+      {"name": "Socket compatible", "value": "Intel/AMD"},
+      {"name": "TDP", "value": "150W"},
+      {"name": "Color", "value": "Negro"}
+    ]
+  },
+  {
+    "id": "MLA012678",
+    "title": "SSD Samsung 970 EVO Plus 1TB NVMe",
+    "price": {
+      "currency": "COP",
+      "amount": 450000,
+      "decimals": 0
+    },
+    "picture_url": "https://http2.mlstatic.com/D_NQ_NP_901234-MLA01267890123_012024-O.webp",
+    "condition": "new",
+    "free_shipping": true,
+    "seller_id": 121,
+    "attributes": [
+      {"name": "Marca", "value": "Samsung"},
+      {"name": "Modelo", "value": "970 EVO Plus"},
+      {"name": "Capacidad", "value": "1 TB"},
+      {"name": "Interfaz", "value": "NVMe M.2"},
+      {"name": "Velocidad lectura", "value": "3500 MB/s"},
+      {"name": "Velocidad escritura", "value": "3300 MB/s"},
+      {"name": "Color", "value": "Negro"}
+    ]
+  },
+  {
+    "id": "MLA123789",
+    "title": "Webcam Logitech C920 HD Pro",
+    "price": {
+      "currency": "COP",
+      "amount": 180000,
+      "decimals": 0
+    },
+    "picture_url": "https://http2.mlstatic.com/D_NQ_NP_012345-MLA12378901234_012024-O.webp",
+    "condition": "new",
+    "free_shipping": true,
+    "seller_id": 122,
+    "attributes": [
+      {"name": "Marca", "value": "Logitech"},
+      {"name": "Modelo", "value": "C920 HD Pro"},
+      {"name": "Resolución", "value": "1080p Full HD"},
+      {"name": "Micrófono", "value": "Estéreo"},
+      {"name": "Conectividad", "value": "USB 2.0"},
+      {"name": "Auto-focus", "value": "Sí"},
+      {"name": "Color", "value": "Negro"}
+    ]
+  },
+  {
+    "id": "MLA234890",
+    "title": "Micrófono Blue Yeti USB Condenser",
+    "price": {
+      "currency": "COP",
+      "amount": 650000,
+      "decimals": 0
+    },
+    "picture_url": "https://http2.mlstatic.com/D_NQ_NP_123456-MLA23489012345_012024-O.webp",
+    "condition": "new",
+    "free_shipping": true,
+    "seller_id": 123,
+    "attributes": [
+      {"name": "Marca", "value": "Blue"},
+      {"name": "Modelo", "value": "Yeti"},
+      {"name": "Tipo", "value": "Condenser"},
+      {"name": "Patrón polar", "value": "Cardioide"},
+      {"name": "Conectividad", "value": "USB"},
+      {"name": "Frecuencia", "value": "20Hz-20kHz"},
+      {"name": "Color", "value": "Negro"}
+    ]
+  },
+  {
+    "id": "MLA345901",
+    "title": "Stream Deck Elgato 15 Keys",
+    "price": {
+      "currency": "COP",
+      "amount": 1200000,
+      "decimals": 0
+    },
+    "picture_url": "https://http2.mlstatic.com/D_NQ_NP_234567-MLA34590123456_012024-O.webp",
+    "condition": "new",
+    "free_shipping": true,
+    "seller_id": 124,
+    "attributes": [
+      {"name": "Marca", "value": "Elgato"},
+      {"name": "Modelo", "value": "Stream Deck"},
+      {"name": "Teclas", "value": "15 LCD"},
+      {"name": "Conectividad", "value": "USB-C"},
+      {"name": "Software", "value": "Stream Deck"},
+      {"name": "Compatible", "value": "Windows/Mac"},
+      {"name": "Color", "value": "Negro"}
+    ]
+  },
+  {
+    "id": "MLA456012",
+    "title": "Laptop Dell Inspiron 14\" Intel i7 16GB 512GB",
+    "price": {
+      "currency": "COP",
+      "amount": 2200000,
+      "decimals": 0
+    },
+    "picture_url": "https://http2.mlstatic.com/D_NQ_NP_345678-MLA45601234567_012024-O.webp",
+    "condition": "used",
+    "free_shipping": false,
+    "seller_id": 125,
+    "attributes": [
+      {"name": "Marca", "value": "Dell"},
+      {"name": "Modelo", "value": "Inspiron 14 5410"},
+      {"name": "Procesador", "value": "Intel Core i7-11370H"},
+      {"name": "RAM", "value": "16 GB"},
+      {"name": "Almacenamiento", "value": "512 GB SSD"},
+      {"name": "Pantalla", "value": "14 pulgadas"},
+      {"name": "Estado", "value": "Excelente"}
+    ]
+  },
+  {
+    "id": "MLA567123",
+    "title": "iPhone 12 128GB Negro",
+    "price": {
+      "currency": "COP",
+      "amount": 1800000,
+      "decimals": 0
+    },
+    "picture_url": "https://http2.mlstatic.com/D_NQ_NP_456789-MLA56712345678_012024-O.webp",
+    "condition": "refurbished",
+    "free_shipping": true,
+    "seller_id": 126,
+    "attributes": [
+      {"name": "Marca", "value": "Apple"},
+      {"name": "Modelo", "value": "iPhone 12"},
+      {"name": "Almacenamiento", "value": "128 GB"},
+      {"name": "Color", "value": "Negro"},
+      {"name": "Estado", "value": "Reacondicionado"},
+      {"name": "Garantía", "value": "6 meses"},
+      {"name": "Incluye", "value": "Cargador y cable"}
+    ]
+  },
+  {
+    "id": "MLA678234",
+    "title": "MacBook Air M1 8GB 256GB",
+    "price": {
+      "currency": "COP",
+      "amount": 3200000,
+      "decimals": 0
+    },
+    "picture_url": "https://http2.mlstatic.com/D_NQ_NP_567890-MLA67823456789_012024-O.webp",
+    "condition": "used",
+    "free_shipping": true,
+    "seller_id": 127,
+    "attributes": [
+      {"name": "Marca", "value": "Apple"},
+      {"name": "Modelo", "value": "MacBook Air M1"},
+      {"name": "Procesador", "value": "Apple M1"},
+      {"name": "RAM", "value": "8 GB"},
+      {"name": "Almacenamiento", "value": "256 GB SSD"},
+      {"name": "Pantalla", "value": "13.3 pulgadas"},
+      {"name": "Estado", "value": "Muy bueno"}
+    ]
+  },
+  {
+    "id": "MLA789345",
+    "title": "Samsung Galaxy S21 128GB Phantom Black",
+    "price": {
+      "currency": "COP",
+      "amount": 1400000,
+      "decimals": 0
+    },
+    "picture_url": "https://http2.mlstatic.com/D_NQ_NP_678901-MLA78934567890_012024-O.webp",
+    "condition": "refurbished",
+    "free_shipping": true,
+    "seller_id": 128,
+    "attributes": [
+      {"name": "Marca", "value": "Samsung"},
+      {"name": "Modelo", "value": "Galaxy S21"},
+      {"name": "Almacenamiento", "value": "128 GB"},
+      {"name": "Color", "value": "Phantom Black"},
+      {"name": "Estado", "value": "Reacondicionado"},
+      {"name": "Garantía", "value": "3 meses"},
+      {"name": "Incluye", "value": "Cargador"}
+    ]
+  },
+  {
+    "id": "MLA890456",
+    "title": "Xbox Series S 512GB",
+    "price": {
+      "currency": "COP",
+      "amount": 1200000,
+      "decimals": 0
+    },
+    "picture_url": "https://http2.mlstatic.com/D_NQ_NP_789012-MLA89045678901_012024-O.webp",
+    "condition": "new",
+    "free_shipping": true,
+    "seller_id": 129,
+    "attributes": [
+      {"name": "Marca", "value": "Microsoft"},
+      {"name": "Modelo", "value": "Xbox Series S"},
+      {"name": "Almacenamiento", "value": "512 GB SSD"},
+      {"name": "Resolución", "value": "1440p"},
+      {"name": "Control incluido", "value": "Xbox Wireless Controller"},
+      {"name": "Game Pass", "value": "3 meses"},
+      {"name": "Color", "value": "Blanco"}
+    ]
+  },
+  {
+    "id": "MLA901567",
+    "title": "Nintendo Switch OLED 64GB",
+    "price": {
+      "currency": "COP",
+      "amount": 1800000,
+      "decimals": 0
+    },
+    "picture_url": "https://http2.mlstatic.com/D_NQ_NP_890123-MLA90156789012_012024-O.webp",
+    "condition": "new",
+    "free_shipping": true,
+    "seller_id": 130,
+    "attributes": [
+      {"name": "Marca", "value": "Nintendo"},
+      {"name": "Modelo", "value": "Switch OLED"},
+      {"name": "Almacenamiento", "value": "64 GB"},
+      {"name": "Pantalla", "value": "7 pulgadas OLED"},
+      {"name": "Modo", "value": "Portátil y TV"},
+      {"name": "Joy-Cons", "value": "Incluidos"},
+      {"name": "Color", "value": "Blanco"}
+    ]
+  }
+]
